@@ -58,6 +58,19 @@ india-mobility-cost-optimizer/
 
 ---
 
+## Power BI Dashboard Previews
+
+### 1. Executive Cost Breakdown
+![Executive Cost Breakdown](assets/powerbi-page1-executive.png)
+
+### 2. Powertrain & Route Variance
+![Powertrain & Route Variance](assets/powerbi-page2-powertrain.png)
+
+### 3. What-If Break-Even Simulator
+![What-If Break-Even Simulator](assets/powerbi-page3-simulator.png)
+
+---
+
 ## SQL Analytical Queries (`sql/02_analysis.sql`)
 
 1. **Blended Cost/km** by City vs. Highway vs. Powertrain (`RANK()` window function)
