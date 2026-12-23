@@ -1,0 +1,13 @@
+route_id,state,route_name,route_type,distance_km,toll_plaza_count,single_trip_toll_inr,return_24h_toll_inr,avg_duration_mins
+BLR_CITY,Karnataka,Bengaluru ORR Tech Corridor,City,18.5,0,0.00,0.00,58
+BLR_EXP,Karnataka,Bengaluru–Mysuru Expressway (NH-275),Toll Expressway,118.0,2,340.00,510.00,95
+BLR_ALT,Karnataka,Bengaluru–Mysuru Old Highway (SH-17),Toll-Free Highway,132.0,0,0.00,0.00,175
+MUM_CITY,Maharashtra,Mumbai WEH (Andheri–BKC–Worli),City,21.0,0,0.00,0.00,62
+MUM_EXP,Maharashtra,Mumbai–Pune Expressway (YCEW),Toll Expressway,94.5,2,320.00,480.00,90
+MUM_ALT,Maharashtra,Old Mumbai–Pune Highway (NH-48 Alt),Toll-Free Highway,108.0,0,0.00,0.00,165
+CHN_CITY,Tamil Nadu,Chennai OMR IT Expressway (City),City,19.5,0,0.00,0.00,52
+CHN_EXP,Tamil Nadu,Chennai–Chengalpattu–Tindivanam (NH-32),Toll Expressway,122.0,3,210.00,315.00,110
+CHN_ALT,Tamil Nadu,Chennai–ECR Coastal Alternate,Toll-Free Highway,135.0,0,0.00,0.00,170
+DEL_CITY,Delhi,Delhi–Gurugram NH-48 Urban Commute,City,24.0,0,0.00,0.00,64
+DEL_EXP,Delhi,Delhi–Agra Yamuna Expressway,Toll Expressway,165.0,3,440.00,660.00,130
+DEL_ALT,Delhi,Delhi–Agra NH-19 Old Mathura Rd,Toll-Free Highway,188.0,0,0.00,0.00,235

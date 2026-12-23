@@ -1,0 +1,328 @@
+{
+  "generated_range": "Jan 2025 \u2013 Dec 2026",
+  "total_trips": 18000,
+  "seed": 42,
+  "fastag_annual_pass": {
+    "cost_inr": 3075.0,
+    "crossings": 200,
+    "effective_per_crossing_inr": 15.38
+  },
+  "states": [
+    {
+      "state": "Karnataka",
+      "city": "Bengaluru",
+      "anchor_dec_2026": {
+        "Petrol_Normal": 111.68,
+        "Petrol_Premium": 120.88,
+        "Diesel": 99.56,
+        "CNG": 90.0,
+        "EV_Home": 7.8,
+        "EV_DC_Fast": 18.5
+      }
+    },
+    {
+      "state": "Maharashtra",
+      "city": "Mumbai",
+      "anchor_dec_2026": {
+        "Petrol_Normal": 111.21,
+        "Petrol_Premium": 120.71,
+        "Diesel": 97.83,
+        "CNG": 91.5,
+        "EV_Home": 8.2,
+        "EV_DC_Fast": 19.2
+      }
+    },
+    {
+      "state": "Tamil Nadu",
+      "city": "Chennai",
+      "anchor_dec_2026": {
+        "Petrol_Normal": 107.76,
+        "Petrol_Premium": 116.56,
+        "Diesel": 99.55,
+        "CNG": 101.5,
+        "EV_Home": 7.1,
+        "EV_DC_Fast": 17.4
+      }
+    },
+    {
+      "state": "Delhi",
+      "city": "New Delhi",
+      "anchor_dec_2026": {
+        "Petrol_Normal": 102.12,
+        "Petrol_Premium": 110.52,
+        "Diesel": 95.2,
+        "CNG": 86.98,
+        "EV_Home": 6.8,
+        "EV_DC_Fast": 16.2
+      }
+    }
+  ],
+  "routes": [
+    {
+      "route_id": "BLR_CITY",
+      "state": "Karnataka",
+      "route_name": "Bengaluru ORR Tech Corridor",
+      "route_type": "City",
+      "distance_km": 18.5,
+      "toll_plaza_count": 0,
+      "single_trip_toll_inr": 0.0,
+      "return_24h_toll_inr": 0.0,
+      "avg_duration_mins": 58
+    },
+    {
+      "route_id": "BLR_EXP",
+      "state": "Karnataka",
+      "route_name": "Bengaluru\u2013Mysuru Expressway (NH-275)",
+      "route_type": "Toll Expressway",
+      "distance_km": 118.0,
+      "toll_plaza_count": 2,
+      "single_trip_toll_inr": 340.0,
+      "return_24h_toll_inr": 510.0,
+      "avg_duration_mins": 95
+    },
+    {
+      "route_id": "BLR_ALT",
+      "state": "Karnataka",
+      "route_name": "Bengaluru\u2013Mysuru Old Highway (SH-17)",
+      "route_type": "Toll-Free Highway",
+      "distance_km": 132.0,
+      "toll_plaza_count": 0,
+      "single_trip_toll_inr": 0.0,
+      "return_24h_toll_inr": 0.0,
+      "avg_duration_mins": 175
+    },
+    {
+      "route_id": "MUM_CITY",
+      "state": "Maharashtra",
+      "route_name": "Mumbai WEH (Andheri\u2013BKC\u2013Worli)",
+      "route_type": "City",
+      "distance_km": 21.0,
+      "toll_plaza_count": 0,
+      "single_trip_toll_inr": 0.0,
+      "return_24h_toll_inr": 0.0,
+      "avg_duration_mins": 62
+    },
+    {
+      "route_id": "MUM_EXP",
+      "state": "Maharashtra",
+      "route_name": "Mumbai\u2013Pune Expressway (YCEW)",
+      "route_type": "Toll Expressway",
+      "distance_km": 94.5,
+      "toll_plaza_count": 2,
+      "single_trip_toll_inr": 320.0,
+      "return_24h_toll_inr": 480.0,
+      "avg_duration_mins": 90
+    },
+    {
+      "route_id": "MUM_ALT",
+      "state": "Maharashtra",
+      "route_name": "Old Mumbai\u2013Pune Highway (NH-48 Alt)",
+      "route_type": "Toll-Free Highway",
+      "distance_km": 108.0,
+      "toll_plaza_count": 0,
+      "single_trip_toll_inr": 0.0,
+      "return_24h_toll_inr": 0.0,
+      "avg_duration_mins": 165
+    },
+    {
+      "route_id": "CHN_CITY",
+      "state": "Tamil Nadu",
+      "route_name": "Chennai OMR IT Expressway (City)",
+      "route_type": "City",
+      "distance_km": 19.5,
+      "toll_plaza_count": 0,
+      "single_trip_toll_inr": 0.0,
+      "return_24h_toll_inr": 0.0,
+      "avg_duration_mins": 52
+    },
+    {
+      "route_id": "CHN_EXP",
+      "state": "Tamil Nadu",
+      "route_name": "Chennai\u2013Chengalpattu\u2013Tindivanam (NH-32)",
+      "route_type": "Toll Expressway",
+      "distance_km": 122.0,
+      "toll_plaza_count": 3,
+      "single_trip_toll_inr": 210.0,
+      "return_24h_toll_inr": 315.0,
+      "avg_duration_mins": 110
+    },
+    {
+      "route_id": "CHN_ALT",
+      "state": "Tamil Nadu",
+      "route_name": "Chennai\u2013ECR Coastal Alternate",
+      "route_type": "Toll-Free Highway",
+      "distance_km": 135.0,
+      "toll_plaza_count": 0,
+      "single_trip_toll_inr": 0.0,
+      "return_24h_toll_inr": 0.0,
+      "avg_duration_mins": 170
+    },
+    {
+      "route_id": "DEL_CITY",
+      "state": "Delhi",
+      "route_name": "Delhi\u2013Gurugram NH-48 Urban Commute",
+      "route_type": "City",
+      "distance_km": 24.0,
+      "toll_plaza_count": 0,
+      "single_trip_toll_inr": 0.0,
+      "return_24h_toll_inr": 0.0,
+      "avg_duration_mins": 64
+    },
+    {
+      "route_id": "DEL_EXP",
+      "state": "Delhi",
+      "route_name": "Delhi\u2013Agra Yamuna Expressway",
+      "route_type": "Toll Expressway",
+      "distance_km": 165.0,
+      "toll_plaza_count": 3,
+      "single_trip_toll_inr": 440.0,
+      "return_24h_toll_inr": 660.0,
+      "avg_duration_mins": 130
+    },
+    {
+      "route_id": "DEL_ALT",
+      "state": "Delhi",
+      "route_name": "Delhi\u2013Agra NH-19 Old Mathura Rd",
+      "route_type": "Toll-Free Highway",
+      "distance_km": 188.0,
+      "toll_plaza_count": 0,
+      "single_trip_toll_inr": 0.0,
+      "return_24h_toll_inr": 0.0,
+      "avg_duration_mins": 235
+    }
+  ],
+  "vehicles": [
+    {
+      "vehicle_id": "VEH_01",
+      "model_name": "Maruti Swift",
+      "segment": "Hatchback",
+      "fuel_type": "Petrol",
+      "city_efficiency": 16.2,
+      "highway_efficiency": 22.4,
+      "ex_showroom_inr": 725000,
+      "maint_cost_per_km": 1.15,
+      "tank_or_battery_size": 37.0
+    },
+    {
+      "vehicle_id": "VEH_02",
+      "model_name": "Hyundai i20",
+      "segment": "Premium Hatchback",
+      "fuel_type": "Petrol",
+      "city_efficiency": 14.5,
+      "highway_efficiency": 20.2,
+      "ex_showroom_inr": 895000,
+      "maint_cost_per_km": 1.32,
+      "tank_or_battery_size": 37.0
+    },
+    {
+      "vehicle_id": "VEH_03",
+      "model_name": "Hyundai Creta 1.4 Turbo DCT",
+      "segment": "Compact SUV",
+      "fuel_type": "Petrol",
+      "city_efficiency": 11.8,
+      "highway_efficiency": 16.4,
+      "ex_showroom_inr": 1785000,
+      "maint_cost_per_km": 1.68,
+      "tank_or_battery_size": 50.0
+    },
+    {
+      "vehicle_id": "VEH_04",
+      "model_name": "Honda City",
+      "segment": "Sedan",
+      "fuel_type": "Petrol",
+      "city_efficiency": 14.2,
+      "highway_efficiency": 18.9,
+      "ex_showroom_inr": 1360000,
+      "maint_cost_per_km": 1.45,
+      "tank_or_battery_size": 40.0
+    },
+    {
+      "vehicle_id": "VEH_05",
+      "model_name": "Maruti Baleno",
+      "segment": "Premium Hatchback",
+      "fuel_type": "Petrol",
+      "city_efficiency": 16.8,
+      "highway_efficiency": 22.9,
+      "ex_showroom_inr": 825000,
+      "maint_cost_per_km": 1.18,
+      "tank_or_battery_size": 37.0
+    },
+    {
+      "vehicle_id": "VEH_06",
+      "model_name": "Tata Nexon Diesel",
+      "segment": "Compact SUV",
+      "fuel_type": "Diesel",
+      "city_efficiency": 17.5,
+      "highway_efficiency": 23.2,
+      "ex_showroom_inr": 1195000,
+      "maint_cost_per_km": 1.55,
+      "tank_or_battery_size": 44.0
+    },
+    {
+      "vehicle_id": "VEH_07",
+      "model_name": "Mahindra XUV700 Diesel",
+      "segment": "Mid-Size SUV",
+      "fuel_type": "Diesel",
+      "city_efficiency": 12.6,
+      "highway_efficiency": 16.8,
+      "ex_showroom_inr": 1990000,
+      "maint_cost_per_km": 1.92,
+      "tank_or_battery_size": 60.0
+    },
+    {
+      "vehicle_id": "VEH_08",
+      "model_name": "Hyundai Creta Diesel",
+      "segment": "Compact SUV",
+      "fuel_type": "Diesel",
+      "city_efficiency": 16.5,
+      "highway_efficiency": 21.8,
+      "ex_showroom_inr": 1595000,
+      "maint_cost_per_km": 1.62,
+      "tank_or_battery_size": 50.0
+    },
+    {
+      "vehicle_id": "VEH_09",
+      "model_name": "Maruti WagonR CNG",
+      "segment": "Hatchback",
+      "fuel_type": "CNG",
+      "city_efficiency": 25.5,
+      "highway_efficiency": 34.0,
+      "ex_showroom_inr": 685000,
+      "maint_cost_per_km": 1.25,
+      "tank_or_battery_size": 10.5
+    },
+    {
+      "vehicle_id": "VEH_10",
+      "model_name": "Tata Punch iCNG",
+      "segment": "Micro SUV",
+      "fuel_type": "CNG",
+      "city_efficiency": 22.0,
+      "highway_efficiency": 27.5,
+      "ex_showroom_inr": 815000,
+      "maint_cost_per_km": 1.3,
+      "tank_or_battery_size": 10.0
+    },
+    {
+      "vehicle_id": "VEH_11",
+      "model_name": "Tata Nexon.ev",
+      "segment": "Compact SUV EV",
+      "fuel_type": "EV",
+      "city_efficiency": 7.2,
+      "highway_efficiency": 6.4,
+      "ex_showroom_inr": 1499000,
+      "maint_cost_per_km": 0.58,
+      "tank_or_battery_size": 45.0
+    },
+    {
+      "vehicle_id": "VEH_12",
+      "model_name": "MG ZS EV",
+      "segment": "Mid-Size SUV EV",
+      "fuel_type": "EV",
+      "city_efficiency": 6.6,
+      "highway_efficiency": 5.9,
+      "ex_showroom_inr": 1898000,
+      "maint_cost_per_km": 0.65,
+      "tank_or_battery_size": 50.3
+    }
+  ]
+}

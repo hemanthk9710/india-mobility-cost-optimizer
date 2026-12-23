@@ -1,0 +1,890 @@
+[
+  {
+    "month": "Jan 25",
+    "year": 2025,
+    "month_num": 1,
+    "Karnataka": {
+      "Petrol_Normal": 110.26,
+      "Petrol_Premium": 119.57,
+      "Diesel": 95.46,
+      "CNG": 85.45,
+      "EV_Home": 7.31,
+      "EV_DC_Fast": 16.65
+    },
+    "Maharashtra": {
+      "Petrol_Normal": 109.41,
+      "Petrol_Premium": 118.9,
+      "Diesel": 93.61,
+      "CNG": 84.45,
+      "EV_Home": 7.54,
+      "EV_DC_Fast": 18.19
+    },
+    "Tamil Nadu": {
+      "Petrol_Normal": 105.91,
+      "Petrol_Premium": 114.74,
+      "Diesel": 91.98,
+      "CNG": 93.75,
+      "EV_Home": 6.53,
+      "EV_DC_Fast": 15.66
+    },
+    "Delhi": {
+      "Petrol_Normal": 101.43,
+      "Petrol_Premium": 109.73,
+      "Diesel": 86.31,
+      "CNG": 84.67,
+      "EV_Home": 6.37,
+      "EV_DC_Fast": 15.11
+    }
+  },
+  {
+    "month": "Feb 25",
+    "year": 2025,
+    "month_num": 2,
+    "Karnataka": {
+      "Petrol_Normal": 110.19,
+      "Petrol_Premium": 119.33,
+      "Diesel": 95.25,
+      "CNG": 85.31,
+      "EV_Home": 7.37,
+      "EV_DC_Fast": 16.78
+    },
+    "Maharashtra": {
+      "Petrol_Normal": 108.88,
+      "Petrol_Premium": 118.53,
+      "Diesel": 93.2,
+      "CNG": 84.49,
+      "EV_Home": 7.59,
+      "EV_DC_Fast": 17.99
+    },
+    "Tamil Nadu": {
+      "Petrol_Normal": 105.39,
+      "Petrol_Premium": 114.13,
+      "Diesel": 92.85,
+      "CNG": 93.64,
+      "EV_Home": 6.55,
+      "EV_DC_Fast": 15.89
+    },
+    "Delhi": {
+      "Petrol_Normal": 101.2,
+      "Petrol_Premium": 109.49,
+      "Diesel": 86.16,
+      "CNG": 84.61,
+      "EV_Home": 6.43,
+      "EV_DC_Fast": 14.87
+    }
+  },
+  {
+    "month": "Mar 25",
+    "year": 2025,
+    "month_num": 3,
+    "Karnataka": {
+      "Petrol_Normal": 110.73,
+      "Petrol_Premium": 119.97,
+      "Diesel": 94.82,
+      "CNG": 84.58,
+      "EV_Home": 7.31,
+      "EV_DC_Fast": 16.65
+    },
+    "Maharashtra": {
+      "Petrol_Normal": 108.6,
+      "Petrol_Premium": 118.25,
+      "Diesel": 94.08,
+      "CNG": 84.14,
+      "EV_Home": 7.54,
+      "EV_DC_Fast": 18.23
+    },
+    "Tamil Nadu": {
+      "Petrol_Normal": 104.76,
+      "Petrol_Premium": 113.57,
+      "Diesel": 93.55,
+      "CNG": 93.25,
+      "EV_Home": 6.53,
+      "EV_DC_Fast": 16.08
+    },
+    "Delhi": {
+      "Petrol_Normal": 100.64,
+      "Petrol_Premium": 109.09,
+      "Diesel": 86.52,
+      "CNG": 83.82,
+      "EV_Home": 6.36,
+      "EV_DC_Fast": 14.75
+    }
+  },
+  {
+    "month": "Apr 25",
+    "year": 2025,
+    "month_num": 4,
+    "Karnataka": {
+      "Petrol_Normal": 111.45,
+      "Petrol_Premium": 120.68,
+      "Diesel": 94.69,
+      "CNG": 84.26,
+      "EV_Home": 7.24,
+      "EV_DC_Fast": 16.73
+    },
+    "Maharashtra": {
+      "Petrol_Normal": 108.34,
+      "Petrol_Premium": 117.71,
+      "Diesel": 94.51,
+      "CNG": 84.36,
+      "EV_Home": 7.54,
+      "EV_DC_Fast": 18.19
+    },
+    "Tamil Nadu": {
+      "Petrol_Normal": 104.84,
+      "Petrol_Premium": 113.49,
+      "Diesel": 94.35,
+      "CNG": 92.5,
+      "EV_Home": 6.53,
+      "EV_DC_Fast": 16.44
+    },
+    "Delhi": {
+      "Petrol_Normal": 100.87,
+      "Petrol_Premium": 109.29,
+      "Diesel": 86.73,
+      "CNG": 83.82,
+      "EV_Home": 6.4,
+      "EV_DC_Fast": 15.12
+    }
+  },
+  {
+    "month": "May 25",
+    "year": 2025,
+    "month_num": 5,
+    "Karnataka": {
+      "Petrol_Normal": 110.81,
+      "Petrol_Premium": 119.91,
+      "Diesel": 94.47,
+      "CNG": 85.09,
+      "EV_Home": 7.18,
+      "EV_DC_Fast": 16.65
+    },
+    "Maharashtra": {
+      "Petrol_Normal": 108.69,
+      "Petrol_Premium": 118.1,
+      "Diesel": 95.02,
+      "CNG": 83.91,
+      "EV_Home": 7.56,
+      "EV_DC_Fast": 18.13
+    },
+    "Tamil Nadu": {
+      "Petrol_Normal": 105.13,
+      "Petrol_Premium": 113.87,
+      "Diesel": 94.02,
+      "CNG": 92.18,
+      "EV_Home": 6.53,
+      "EV_DC_Fast": 16.46
+    },
+    "Delhi": {
+      "Petrol_Normal": 101.85,
+      "Petrol_Premium": 110.17,
+      "Diesel": 87.29,
+      "CNG": 84.63,
+      "EV_Home": 6.41,
+      "EV_DC_Fast": 15.36
+    }
+  },
+  {
+    "month": "Jun 25",
+    "year": 2025,
+    "month_num": 6,
+    "Karnataka": {
+      "Petrol_Normal": 111.54,
+      "Petrol_Premium": 120.82,
+      "Diesel": 93.99,
+      "CNG": 86.06,
+      "EV_Home": 7.18,
+      "EV_DC_Fast": 16.65
+    },
+    "Maharashtra": {
+      "Petrol_Normal": 108.61,
+      "Petrol_Premium": 118.04,
+      "Diesel": 95.15,
+      "CNG": 84.89,
+      "EV_Home": 7.61,
+      "EV_DC_Fast": 18.32
+    },
+    "Tamil Nadu": {
+      "Petrol_Normal": 105.74,
+      "Petrol_Premium": 114.52,
+      "Diesel": 94.37,
+      "CNG": 93.05,
+      "EV_Home": 6.53,
+      "EV_DC_Fast": 16.29
+    },
+    "Delhi": {
+      "Petrol_Normal": 101.5,
+      "Petrol_Premium": 109.96,
+      "Diesel": 87.66,
+      "CNG": 85.63,
+      "EV_Home": 6.34,
+      "EV_DC_Fast": 15.53
+    }
+  },
+  {
+    "month": "Jul 25",
+    "year": 2025,
+    "month_num": 7,
+    "Karnataka": {
+      "Petrol_Normal": 111.89,
+      "Petrol_Premium": 121.1,
+      "Diesel": 94.46,
+      "CNG": 86.7,
+      "EV_Home": 7.29,
+      "EV_DC_Fast": 17.0
+    },
+    "Maharashtra": {
+      "Petrol_Normal": 108.34,
+      "Petrol_Premium": 117.97,
+      "Diesel": 95.21,
+      "CNG": 86.04,
+      "EV_Home": 7.54,
+      "EV_DC_Fast": 18.33
+    },
+    "Tamil Nadu": {
+      "Petrol_Normal": 105.54,
+      "Petrol_Premium": 114.36,
+      "Diesel": 94.41,
+      "CNG": 92.89,
+      "EV_Home": 6.54,
+      "EV_DC_Fast": 16.23
+    },
+    "Delhi": {
+      "Petrol_Normal": 101.57,
+      "Petrol_Premium": 110.05,
+      "Diesel": 87.47,
+      "CNG": 86.29,
+      "EV_Home": 6.4,
+      "EV_DC_Fast": 15.79
+    }
+  },
+  {
+    "month": "Aug 25",
+    "year": 2025,
+    "month_num": 8,
+    "Karnataka": {
+      "Petrol_Normal": 111.61,
+      "Petrol_Premium": 120.89,
+      "Diesel": 94.75,
+      "CNG": 87.07,
+      "EV_Home": 7.26,
+      "EV_DC_Fast": 17.04
+    },
+    "Maharashtra": {
+      "Petrol_Normal": 107.9,
+      "Petrol_Premium": 117.51,
+      "Diesel": 95.29,
+      "CNG": 87.27,
+      "EV_Home": 7.54,
+      "EV_DC_Fast": 18.24
+    },
+    "Tamil Nadu": {
+      "Petrol_Normal": 105.97,
+      "Petrol_Premium": 114.82,
+      "Diesel": 95.14,
+      "CNG": 93.06,
+      "EV_Home": 6.53,
+      "EV_DC_Fast": 16.24
+    },
+    "Delhi": {
+      "Petrol_Normal": 101.1,
+      "Petrol_Premium": 109.4,
+      "Diesel": 87.3,
+      "CNG": 86.72,
+      "EV_Home": 6.35,
+      "EV_DC_Fast": 15.96
+    }
+  },
+  {
+    "month": "Sep 25",
+    "year": 2025,
+    "month_num": 9,
+    "Karnataka": {
+      "Petrol_Normal": 111.89,
+      "Petrol_Premium": 121.1,
+      "Diesel": 95.45,
+      "CNG": 87.61,
+      "EV_Home": 7.27,
+      "EV_DC_Fast": 17.07
+    },
+    "Maharashtra": {
+      "Petrol_Normal": 108.13,
+      "Petrol_Premium": 117.74,
+      "Diesel": 94.88,
+      "CNG": 88.23,
+      "EV_Home": 7.54,
+      "EV_DC_Fast": 18.46
+    },
+    "Tamil Nadu": {
+      "Petrol_Normal": 106.63,
+      "Petrol_Premium": 115.42,
+      "Diesel": 95.72,
+      "CNG": 93.97,
+      "EV_Home": 6.59,
+      "EV_DC_Fast": 16.26
+    },
+    "Delhi": {
+      "Petrol_Normal": 101.76,
+      "Petrol_Premium": 110.19,
+      "Diesel": 87.44,
+      "CNG": 87.82,
+      "EV_Home": 6.37,
+      "EV_DC_Fast": 15.94
+    }
+  },
+  {
+    "month": "Oct 25",
+    "year": 2025,
+    "month_num": 10,
+    "Karnataka": {
+      "Petrol_Normal": 112.34,
+      "Petrol_Premium": 121.39,
+      "Diesel": 95.8,
+      "CNG": 88.89,
+      "EV_Home": 7.39,
+      "EV_DC_Fast": 16.89
+    },
+    "Maharashtra": {
+      "Petrol_Normal": 108.22,
+      "Petrol_Premium": 117.68,
+      "Diesel": 94.61,
+      "CNG": 89.53,
+      "EV_Home": 7.57,
+      "EV_DC_Fast": 18.34
+    },
+    "Tamil Nadu": {
+      "Petrol_Normal": 105.99,
+      "Petrol_Premium": 114.77,
+      "Diesel": 95.32,
+      "CNG": 93.64,
+      "EV_Home": 6.61,
+      "EV_DC_Fast": 16.21
+    },
+    "Delhi": {
+      "Petrol_Normal": 102.39,
+      "Petrol_Premium": 110.86,
+      "Diesel": 87.97,
+      "CNG": 87.9,
+      "EV_Home": 6.33,
+      "EV_DC_Fast": 16.34
+    }
+  },
+  {
+    "month": "Nov 25",
+    "year": 2025,
+    "month_num": 11,
+    "Karnataka": {
+      "Petrol_Normal": 112.03,
+      "Petrol_Premium": 121.18,
+      "Diesel": 96.45,
+      "CNG": 88.89,
+      "EV_Home": 7.44,
+      "EV_DC_Fast": 17.06
+    },
+    "Maharashtra": {
+      "Petrol_Normal": 108.67,
+      "Petrol_Premium": 118.07,
+      "Diesel": 95.23,
+      "CNG": 88.84,
+      "EV_Home": 7.7,
+      "EV_DC_Fast": 18.7
+    },
+    "Tamil Nadu": {
+      "Petrol_Normal": 105.81,
+      "Petrol_Premium": 114.52,
+      "Diesel": 95.13,
+      "CNG": 94.64,
+      "EV_Home": 6.55,
+      "EV_DC_Fast": 16.16
+    },
+    "Delhi": {
+      "Petrol_Normal": 101.75,
+      "Petrol_Premium": 110.03,
+      "Diesel": 88.72,
+      "CNG": 87.53,
+      "EV_Home": 6.34,
+      "EV_DC_Fast": 16.44
+    }
+  },
+  {
+    "month": "Dec 25",
+    "year": 2025,
+    "month_num": 12,
+    "Karnataka": {
+      "Petrol_Normal": 111.43,
+      "Petrol_Premium": 120.49,
+      "Diesel": 96.7,
+      "CNG": 88.43,
+      "EV_Home": 7.42,
+      "EV_DC_Fast": 16.98
+    },
+    "Maharashtra": {
+      "Petrol_Normal": 109.71,
+      "Petrol_Premium": 119.31,
+      "Diesel": 95.82,
+      "CNG": 89.2,
+      "EV_Home": 7.69,
+      "EV_DC_Fast": 18.79
+    },
+    "Tamil Nadu": {
+      "Petrol_Normal": 105.88,
+      "Petrol_Premium": 114.67,
+      "Diesel": 94.88,
+      "CNG": 95.67,
+      "EV_Home": 6.53,
+      "EV_DC_Fast": 16.38
+    },
+    "Delhi": {
+      "Petrol_Normal": 102.22,
+      "Petrol_Premium": 110.72,
+      "Diesel": 88.96,
+      "CNG": 87.6,
+      "EV_Home": 6.41,
+      "EV_DC_Fast": 16.2
+    }
+  },
+  {
+    "month": "Jan 26",
+    "year": 2026,
+    "month_num": 1,
+    "Karnataka": {
+      "Petrol_Normal": 111.64,
+      "Petrol_Premium": 120.97,
+      "Diesel": 96.7,
+      "CNG": 89.16,
+      "EV_Home": 7.46,
+      "EV_DC_Fast": 17.08
+    },
+    "Maharashtra": {
+      "Petrol_Normal": 109.59,
+      "Petrol_Premium": 119.15,
+      "Diesel": 95.96,
+      "CNG": 90.21,
+      "EV_Home": 7.64,
+      "EV_DC_Fast": 18.92
+    },
+    "Tamil Nadu": {
+      "Petrol_Normal": 105.39,
+      "Petrol_Premium": 114.31,
+      "Diesel": 95.63,
+      "CNG": 95.1,
+      "EV_Home": 6.57,
+      "EV_DC_Fast": 16.68
+    },
+    "Delhi": {
+      "Petrol_Normal": 101.98,
+      "Petrol_Premium": 110.52,
+      "Diesel": 89.61,
+      "CNG": 87.94,
+      "EV_Home": 6.4,
+      "EV_DC_Fast": 16.0
+    }
+  },
+  {
+    "month": "Feb 26",
+    "year": 2026,
+    "month_num": 2,
+    "Karnataka": {
+      "Petrol_Normal": 111.36,
+      "Petrol_Premium": 120.67,
+      "Diesel": 97.56,
+      "CNG": 88.72,
+      "EV_Home": 7.43,
+      "EV_DC_Fast": 17.27
+    },
+    "Maharashtra": {
+      "Petrol_Normal": 109.28,
+      "Petrol_Premium": 118.81,
+      "Diesel": 96.24,
+      "CNG": 90.34,
+      "EV_Home": 7.72,
+      "EV_DC_Fast": 18.94
+    },
+    "Tamil Nadu": {
+      "Petrol_Normal": 106.18,
+      "Petrol_Premium": 115.07,
+      "Diesel": 96.33,
+      "CNG": 95.95,
+      "EV_Home": 6.53,
+      "EV_DC_Fast": 16.63
+    },
+    "Delhi": {
+      "Petrol_Normal": 102.17,
+      "Petrol_Premium": 110.45,
+      "Diesel": 89.79,
+      "CNG": 88.0,
+      "EV_Home": 6.33,
+      "EV_DC_Fast": 15.91
+    }
+  },
+  {
+    "month": "Mar 26",
+    "year": 2026,
+    "month_num": 3,
+    "Karnataka": {
+      "Petrol_Normal": 110.76,
+      "Petrol_Premium": 120.06,
+      "Diesel": 97.79,
+      "CNG": 89.2,
+      "EV_Home": 7.41,
+      "EV_DC_Fast": 17.49
+    },
+    "Maharashtra": {
+      "Petrol_Normal": 109.87,
+      "Petrol_Premium": 119.52,
+      "Diesel": 97.05,
+      "CNG": 91.48,
+      "EV_Home": 7.76,
+      "EV_DC_Fast": 19.09
+    },
+    "Tamil Nadu": {
+      "Petrol_Normal": 107.07,
+      "Petrol_Premium": 115.77,
+      "Diesel": 96.93,
+      "CNG": 95.71,
+      "EV_Home": 6.58,
+      "EV_DC_Fast": 16.59
+    },
+    "Delhi": {
+      "Petrol_Normal": 102.7,
+      "Petrol_Premium": 110.96,
+      "Diesel": 90.28,
+      "CNG": 87.33,
+      "EV_Home": 6.35,
+      "EV_DC_Fast": 16.2
+    }
+  },
+  {
+    "month": "Apr 26",
+    "year": 2026,
+    "month_num": 4,
+    "Karnataka": {
+      "Petrol_Normal": 110.83,
+      "Petrol_Premium": 119.97,
+      "Diesel": 98.3,
+      "CNG": 89.76,
+      "EV_Home": 7.43,
+      "EV_DC_Fast": 17.25
+    },
+    "Maharashtra": {
+      "Petrol_Normal": 110.14,
+      "Petrol_Premium": 119.69,
+      "Diesel": 96.69,
+      "CNG": 91.2,
+      "EV_Home": 7.9,
+      "EV_DC_Fast": 19.23
+    },
+    "Tamil Nadu": {
+      "Petrol_Normal": 107.25,
+      "Petrol_Premium": 115.93,
+      "Diesel": 97.68,
+      "CNG": 96.61,
+      "EV_Home": 6.53,
+      "EV_DC_Fast": 16.77
+    },
+    "Delhi": {
+      "Petrol_Normal": 102.38,
+      "Petrol_Premium": 110.72,
+      "Diesel": 90.62,
+      "CNG": 88.01,
+      "EV_Home": 6.32,
+      "EV_DC_Fast": 16.44
+    }
+  },
+  {
+    "month": "May 26",
+    "year": 2026,
+    "month_num": 5,
+    "Karnataka": {
+      "Petrol_Normal": 110.33,
+      "Petrol_Premium": 119.4,
+      "Diesel": 98.92,
+      "CNG": 90.93,
+      "EV_Home": 7.55,
+      "EV_DC_Fast": 17.56
+    },
+    "Maharashtra": {
+      "Petrol_Normal": 109.85,
+      "Petrol_Premium": 119.2,
+      "Diesel": 96.45,
+      "CNG": 90.98,
+      "EV_Home": 8.03,
+      "EV_DC_Fast": 19.14
+    },
+    "Tamil Nadu": {
+      "Petrol_Normal": 107.05,
+      "Petrol_Premium": 115.85,
+      "Diesel": 97.58,
+      "CNG": 97.62,
+      "EV_Home": 6.63,
+      "EV_DC_Fast": 16.57
+    },
+    "Delhi": {
+      "Petrol_Normal": 102.8,
+      "Petrol_Premium": 111.25,
+      "Diesel": 91.36,
+      "CNG": 88.67,
+      "EV_Home": 6.29,
+      "EV_DC_Fast": 16.44
+    }
+  },
+  {
+    "month": "Jun 26",
+    "year": 2026,
+    "month_num": 6,
+    "Karnataka": {
+      "Petrol_Normal": 111.2,
+      "Petrol_Premium": 120.51,
+      "Diesel": 99.25,
+      "CNG": 90.69,
+      "EV_Home": 7.56,
+      "EV_DC_Fast": 17.94
+    },
+    "Maharashtra": {
+      "Petrol_Normal": 109.92,
+      "Petrol_Premium": 119.52,
+      "Diesel": 96.87,
+      "CNG": 91.07,
+      "EV_Home": 8.04,
+      "EV_DC_Fast": 19.47
+    },
+    "Tamil Nadu": {
+      "Petrol_Normal": 107.48,
+      "Petrol_Premium": 116.32,
+      "Diesel": 97.21,
+      "CNG": 98.5,
+      "EV_Home": 6.67,
+      "EV_DC_Fast": 16.56
+    },
+    "Delhi": {
+      "Petrol_Normal": 102.85,
+      "Petrol_Premium": 111.39,
+      "Diesel": 92.19,
+      "CNG": 88.36,
+      "EV_Home": 6.34,
+      "EV_DC_Fast": 16.68
+    }
+  },
+  {
+    "month": "Jul 26",
+    "year": 2026,
+    "month_num": 7,
+    "Karnataka": {
+      "Petrol_Normal": 111.7,
+      "Petrol_Premium": 121.03,
+      "Diesel": 99.93,
+      "CNG": 90.33,
+      "EV_Home": 7.62,
+      "EV_DC_Fast": 18.03
+    },
+    "Maharashtra": {
+      "Petrol_Normal": 110.75,
+      "Petrol_Premium": 120.19,
+      "Diesel": 96.67,
+      "CNG": 91.21,
+      "EV_Home": 8.06,
+      "EV_DC_Fast": 19.3
+    },
+    "Tamil Nadu": {
+      "Petrol_Normal": 107.18,
+      "Petrol_Premium": 115.93,
+      "Diesel": 96.87,
+      "CNG": 99.65,
+      "EV_Home": 6.81,
+      "EV_DC_Fast": 16.75
+    },
+    "Delhi": {
+      "Petrol_Normal": 102.32,
+      "Petrol_Premium": 110.69,
+      "Diesel": 92.5,
+      "CNG": 87.85,
+      "EV_Home": 6.38,
+      "EV_DC_Fast": 16.64
+    }
+  },
+  {
+    "month": "Aug 26",
+    "year": 2026,
+    "month_num": 8,
+    "Karnataka": {
+      "Petrol_Normal": 112.3,
+      "Petrol_Premium": 121.38,
+      "Diesel": 99.52,
+      "CNG": 90.31,
+      "EV_Home": 7.61,
+      "EV_DC_Fast": 18.43
+    },
+    "Maharashtra": {
+      "Petrol_Normal": 110.55,
+      "Petrol_Premium": 120.1,
+      "Diesel": 96.22,
+      "CNG": 90.81,
+      "EV_Home": 8.15,
+      "EV_DC_Fast": 19.2
+    },
+    "Tamil Nadu": {
+      "Petrol_Normal": 107.75,
+      "Petrol_Premium": 116.65,
+      "Diesel": 97.16,
+      "CNG": 99.55,
+      "EV_Home": 6.82,
+      "EV_DC_Fast": 16.98
+    },
+    "Delhi": {
+      "Petrol_Normal": 103.11,
+      "Petrol_Premium": 111.57,
+      "Diesel": 93.38,
+      "CNG": 88.18,
+      "EV_Home": 6.46,
+      "EV_DC_Fast": 16.53
+    }
+  },
+  {
+    "month": "Sep 26",
+    "year": 2026,
+    "month_num": 9,
+    "Karnataka": {
+      "Petrol_Normal": 112.03,
+      "Petrol_Premium": 121.23,
+      "Diesel": 99.1,
+      "CNG": 90.28,
+      "EV_Home": 7.72,
+      "EV_DC_Fast": 18.43
+    },
+    "Maharashtra": {
+      "Petrol_Normal": 110.83,
+      "Petrol_Premium": 120.46,
+      "Diesel": 96.92,
+      "CNG": 90.53,
+      "EV_Home": 8.13,
+      "EV_DC_Fast": 19.39
+    },
+    "Tamil Nadu": {
+      "Petrol_Normal": 108.13,
+      "Petrol_Premium": 117.01,
+      "Diesel": 97.82,
+      "CNG": 100.3,
+      "EV_Home": 6.88,
+      "EV_DC_Fast": 17.2
+    },
+    "Delhi": {
+      "Petrol_Normal": 103.27,
+      "Petrol_Premium": 111.54,
+      "Diesel": 93.8,
+      "CNG": 88.05,
+      "EV_Home": 6.47,
+      "EV_DC_Fast": 16.53
+    }
+  },
+  {
+    "month": "Oct 26",
+    "year": 2026,
+    "month_num": 10,
+    "Karnataka": {
+      "Petrol_Normal": 111.85,
+      "Petrol_Premium": 120.92,
+      "Diesel": 99.04,
+      "CNG": 90.81,
+      "EV_Home": 7.85,
+      "EV_DC_Fast": 18.22
+    },
+    "Maharashtra": {
+      "Petrol_Normal": 110.99,
+      "Petrol_Premium": 120.38,
+      "Diesel": 97.68,
+      "CNG": 91.54,
+      "EV_Home": 8.27,
+      "EV_DC_Fast": 19.53
+    },
+    "Tamil Nadu": {
+      "Petrol_Normal": 107.94,
+      "Petrol_Premium": 116.79,
+      "Diesel": 98.06,
+      "CNG": 99.55,
+      "EV_Home": 6.86,
+      "EV_DC_Fast": 17.3
+    },
+    "Delhi": {
+      "Petrol_Normal": 103.04,
+      "Petrol_Premium": 111.5,
+      "Diesel": 94.41,
+      "CNG": 87.82,
+      "EV_Home": 6.6,
+      "EV_DC_Fast": 16.31
+    }
+  },
+  {
+    "month": "Nov 26",
+    "year": 2026,
+    "month_num": 11,
+    "Karnataka": {
+      "Petrol_Normal": 111.24,
+      "Petrol_Premium": 120.52,
+      "Diesel": 99.88,
+      "CNG": 90.59,
+      "EV_Home": 7.82,
+      "EV_DC_Fast": 18.24
+    },
+    "Maharashtra": {
+      "Petrol_Normal": 110.56,
+      "Petrol_Premium": 119.94,
+      "Diesel": 97.46,
+      "CNG": 91.45,
+      "EV_Home": 8.27,
+      "EV_DC_Fast": 19.4
+    },
+    "Tamil Nadu": {
+      "Petrol_Normal": 108.23,
+      "Petrol_Premium": 116.95,
+      "Diesel": 98.82,
+      "CNG": 100.6,
+      "EV_Home": 6.99,
+      "EV_DC_Fast": 17.65
+    },
+    "Delhi": {
+      "Petrol_Normal": 102.43,
+      "Petrol_Premium": 110.87,
+      "Diesel": 94.52,
+      "CNG": 87.62,
+      "EV_Home": 6.71,
+      "EV_DC_Fast": 16.36
+    }
+  },
+  {
+    "month": "Dec 26",
+    "year": 2026,
+    "month_num": 12,
+    "Karnataka": {
+      "Petrol_Normal": 111.68,
+      "Petrol_Premium": 120.88,
+      "Diesel": 99.56,
+      "CNG": 90.0,
+      "EV_Home": 7.8,
+      "EV_DC_Fast": 18.5
+    },
+    "Maharashtra": {
+      "Petrol_Normal": 111.21,
+      "Petrol_Premium": 120.71,
+      "Diesel": 97.83,
+      "CNG": 91.5,
+      "EV_Home": 8.2,
+      "EV_DC_Fast": 19.2
+    },
+    "Tamil Nadu": {
+      "Petrol_Normal": 107.76,
+      "Petrol_Premium": 116.56,
+      "Diesel": 99.55,
+      "CNG": 101.5,
+      "EV_Home": 7.1,
+      "EV_DC_Fast": 17.4
+    },
+    "Delhi": {
+      "Petrol_Normal": 102.12,
+      "Petrol_Premium": 110.52,
+      "Diesel": 95.2,
+      "CNG": 86.98,
+      "EV_Home": 6.8,
+      "EV_DC_Fast": 16.2
+    }
+  }
+]

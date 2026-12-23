@@ -1,0 +1,323 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>India Mobility Cost Optimizer — What does a kilometre really cost you?</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,800&family=IBM+Plex+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+<header class="hero">
+  <img class="hero-img" src="/hero-bg.webp" alt="Illustration of cars driving on an Indian highway at dusk, under blank green sign gantries with hills behind" />
+  <div class="hero-shade" aria-hidden="true"></div>
+  <div class="wrap hero-inner">
+    <div class="hero-top">
+      <span class="nh-badge"><span class="shield">NH</span> India Mobility Cost Optimizer</span>
+      <span class="hero-anchor">Dec 2026 Retail Anchors · 18,000 Trips · FY 2026-27 FASTag</span>
+    </div>
+    <div class="hero-mid">
+      <h1>What does a kilometre <span class="hl">really</span> cost you?</h1>
+      <p class="hero-sub">Fuel is only the first toll booth. Drive through state prices, twelve cars, FASTag maths and the depreciation nobody puts on the brochure — one live number, the whole way.</p>
+      <div class="hero-grid">
+        <div class="odo" aria-live="polite">
+          <div class="odo-label"><span>Blended running cost</span><span class="live-dot">● LIVE</span></div>
+          <div class="odo-big"><span class="cur">₹</span><span class="num" data-odo>0.00</span><span class="per">/ km</span></div>
+          <div class="odo-who"><span data-who-car>Maruti Swift · Petrol</span> <span data-who-where>in Karnataka · 15,000 km/yr</span></div>
+          <div class="odo-chips">
+            <span class="chip">Year <b data-chip-annual>₹1,12,284</b></span>
+            <span class="chip">Month <b data-chip-monthly>₹9,357</b></span>
+            <span class="chip">Fuel <b data-chip-fuel>₹91,959/yr</b></span>
+            <span class="chip">Toll <b data-chip-toll>₹3,075/yr</b></span>
+          </div>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-yellow" href="#state">Start the drive ↓</a>
+          <a class="btn btn-ghost" href="#verdict">Skip to the verdict</a>
+          <p class="hero-note">Every control on this page moves that number. Change the state, swap the car, kill the FASTag pass — watch the odometer.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="ticker" aria-hidden="true"><div class="ticker-track" data-ticker></div></div>
+</header>
+
+<div class="wrap layout">
+<main>
+
+  <!-- 01 STATE -->
+  <section class="chapter reveal" id="state">
+    <div class="mile"><span class="mile-marker">KM 01</span><span class="mile-line"></span><span class="mile-km">STATE PRICES</span></div>
+    <h2>Same car. Different state. <span class="hl">Different bill.</span></h2>
+    <p class="lede">Pick a registration plate. Petrol in Bengaluru and petrol in Delhi are two different fuels as far as your wallet is concerned — the boards below reprice instantly.</p>
+    <div class="panel">
+      <div class="plates" data-plates role="group" aria-label="Choose a state"></div>
+      <div class="price-boards">
+        <div class="board petrol"><div class="b-label">Petrol</div><div class="b-val" data-price="petrol">₹111.68</div><div class="b-unit">per litre</div></div>
+        <div class="board diesel"><div class="b-label">Diesel</div><div class="b-val" data-price="diesel">₹99.56</div><div class="b-unit">per litre</div></div>
+        <div class="board cng"><div class="b-label">CNG</div><div class="b-val" data-price="cng">₹90.00</div><div class="b-unit">per kg</div></div>
+        <div class="board ev"><div class="b-label">Home charging</div><div class="b-val" data-price="ev">₹7.80</div><div class="b-unit">per unit (kWh)</div></div>
+      </div>
+      <p class="fineprint">Premium petrol (for the Creta Turbo) sits at <b data-price-premium>₹120.88/L</b> here. Delhi’s cheaper petrol alone drops the Swift from <b>₹7.49/km to ₹6.96/km</b> — try the DL plate.</p>
+    </div>
+  </section>
+
+  <!-- 02 CAR -->
+  <section class="chapter reveal" id="car">
+    <div class="mile"><span class="mile-marker">KM 02</span><span class="mile-line"></span><span class="mile-km">PICK YOUR RIDE</span></div>
+    <h2>Twelve cars, four fuels, <span class="hl">one rude gap.</span></h2>
+    <p class="lede">Every card is priced live for your state, distance and toll setup. Tap the Nexon.ev after the Swift — that drop from ₹7.49 to ₹1.78 a kilometre is the whole EV argument in one tap.</p>
+    <div class="filters" data-filters role="group" aria-label="Filter cars by fuel"></div>
+    <div class="cars" data-cars></div>
+    <p class="fineprint">Rates blend fuel/energy, tolls and routine upkeep (service, tyres, consumables). Purchase price and depreciation get their own chapter — that’s where this story twists.</p>
+  </section>
+
+  <!-- 03 DISTANCE -->
+  <section class="chapter reveal" id="distance">
+    <div class="mile"><span class="mile-marker">KM 03</span><span class="mile-line"></span><span class="mile-km">DISTANCE &amp; ROAD MIX</span></div>
+    <h2>How far, and <span class="hl">on what roads?</span></h2>
+    <p class="lede">Distance spreads fixed costs thinner. Road mix decides how much of your year is traffic, how much is expressway tolls, and how much is the scenic alternate route.</p>
+    <div class="panel">
+      <div class="dist-head">
+        <div class="dist-num"><span data-dist-num>15,000</span> <small>km / year</small></div>
+        <div class="dist-presets" data-presets role="group" aria-label="Distance presets"></div>
+      </div>
+      <input type="range" min="5000" max="40000" step="500" value="15000" data-dist aria-label="Annual distance in kilometres" />
+      <div class="scale"><span>5,000 · weekend car</span><span>15,000 · typical</span><span>40,000 · road warrior</span></div>
+      <div class="mix">
+        <h3>Your road mix</h3>
+        <div class="mix-row">
+          <label for="mix-city"><span class="sw" style="background:#5b6470"></span>City crawl</label>
+          <input id="mix-city" type="range" min="0" max="90" step="5" value="60" data-mix="city" />
+          <span class="mv" data-mix-val="city">60%</span>
+        </div>
+        <div class="mix-row">
+          <label for="mix-toll"><span class="sw" style="background:var(--sign)"></span>Toll expressway</label>
+          <input id="mix-toll" type="range" min="0" max="90" step="5" value="25" data-mix="toll" />
+          <span class="mv" data-mix-val="toll">25%</span>
+        </div>
+        <div class="mix-row">
+          <label for="mix-alt"><span class="sw" style="background:#b07d2b"></span>Alternate route</label>
+          <input id="mix-alt" type="range" min="0" max="90" step="5" value="15" data-mix="alt" />
+          <span class="mv" data-mix-val="alt">15%</span>
+        </div>
+        <div class="route-bar" aria-hidden="true">
+          <div class="route-seg city" data-route="city" style="width:60%">CITY 60%</div>
+          <div class="route-seg toll" data-route="toll" style="width:25%">TOLL 25%</div>
+          <div class="route-seg alt" data-route="alt" style="width:15%">ALT 15%</div>
+        </div>
+        <p class="route-caption" data-route-caption></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 04 TOLL -->
+  <section class="chapter reveal" id="toll">
+    <div class="mile"><span class="mile-marker">KM 04</span><span class="mile-line"></span><span class="mile-km">THE TOLL TRAP</span></div>
+    <h2>The ₹3,075 pass vs <span class="hl">paying every plaza.</span></h2>
+    <p class="lede">The FASTag annual pass covers 200 crossings. Flip it off and watch what your expressway habit actually costs plaza by plaza.</p>
+    <div class="panel">
+      <div class="toll-grid">
+        <div>
+          <div class="flip" data-flip>
+            <div class="flip-inner">
+              <div class="flip-face flip-front">
+                <div class="f-top"><span>FASTag Annual Pass</span><span>200 crossings</span></div>
+                <div class="f-big">₹3,075</div>
+                <p class="f-sub">One payment, a year of plazas. <span data-flip-front-sub></span></p>
+                <div class="f-strip" aria-hidden="true"></div>
+              </div>
+              <div class="flip-face flip-back">
+                <div class="f-top"><span>Pay per trip</span><span data-flip-back-cross>64 crossings</span></div>
+                <div class="f-big" data-flip-back-big>₹10,880</div>
+                <p class="f-sub">At an average ₹170 a plaza, every beep is a small leak. <span data-flip-back-sub></span></p>
+                <div class="f-strip" aria-hidden="true"></div>
+              </div>
+            </div>
+          </div>
+          <div class="switch-row">
+            <div>
+              <div class="s-label">FASTag annual pass</div>
+              <div class="s-sub" data-switch-sub>On — tolls capped at the pass price.</div>
+            </div>
+            <button class="switch" role="switch" aria-checked="true" aria-label="FASTag annual pass" data-fastag></button>
+          </div>
+        </div>
+        <div>
+          <div class="stat"><span class="k">Plaza crossings a year<br><b data-cross-note>from your road mix</b></span><span class="v" data-stat-cross>64</span></div>
+          <div class="stat"><span class="k">Pay-per-trip toll bill</span><span class="v" data-stat-pay>₹10,880</span></div>
+          <div class="stat"><span class="k">With the annual pass</span><span class="v" data-stat-pass>₹3,075</span></div>
+          <div class="stat"><span class="k"><b>Pass saves you</b></span><span class="v good" data-stat-save>₹7,805 / yr</span></div>
+          <div class="breakeven">
+            <div class="be-track">
+              <div class="be-fill" data-be-fill style="width:32%"></div>
+              <div class="be-mark" data-be-mark style="left:9.5%"></div>
+            </div>
+            <p class="be-caption" data-be-caption></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 05 CHARGING -->
+  <section class="chapter reveal" id="charging">
+    <div class="mile"><span class="mile-marker">KM 05</span><span class="mile-line"></span><span class="mile-km">CHARGING</span></div>
+    <h2>Home socket or highway charger? <span class="hl">₹10.70 apart.</span></h2>
+    <p class="lede">An EV’s running cost is decided less by the car and more by where it plugs in. Home charging at ₹7.80 a unit vs DC fast charging at ₹18.50 — same Nexon.ev, nearly double the per-km cost.</p>
+    <div class="panel">
+      <div class="segmented" role="group" aria-label="Charging source">
+        <button class="seg" data-charge="home" aria-pressed="true">
+          <span class="seg-t">⌂ Home charging</span>
+          <span class="seg-p">₹7.80 / unit</span>
+          <span class="seg-s">Overnight, off your domestic tariff. The EV cheat code.</span>
+        </button>
+        <button class="seg" data-charge="dc" aria-pressed="false">
+          <span class="seg-t">⚡ DC fast charging</span>
+          <span class="seg-p">₹18.50 / unit</span>
+          <span class="seg-s">Highway stops and public chargers. Convenient, priced like it.</span>
+        </button>
+      </div>
+      <div class="charge-bars">
+        <div class="cbar-row"><span class="cl">Nexon.ev · home</span><div class="cbar-track"><div class="cbar-fill home" data-cbar="home" style="width:45%"></div></div><span class="cv" data-cval="home">₹1.78/km</span></div>
+        <div class="cbar-row"><span class="cl">Nexon.ev · DC fast</span><div class="cbar-track"><div class="cbar-fill dc" data-cbar="dc" style="width:79%"></div></div><span class="cv" data-cval="dc">₹3.15/km</span></div>
+      </div>
+      <p class="fineprint" data-charge-note></p>
+    </div>
+  </section>
+
+  <!-- 06 TREND -->
+  <section class="chapter reveal" id="trend">
+    <div class="mile"><span class="mile-marker">KM 06</span><span class="mile-line"></span><span class="mile-km">24-MONTH PRICE TREND</span></div>
+    <h2>Two years of prices, <span class="hl">drawn honestly.</span></h2>
+    <p class="lede">Indexed to January 2025 = 100, so a ₹90 fuel and a ₹7.80 unit can share one chart. CNG has climbed hardest; home electricity barely moved. That slope is a running-cost forecast in disguise.</p>
+    <div class="panel">
+      <div class="trend-legend">
+        <span><i style="background:var(--petrol)"></i>Petrol</span>
+        <span><i style="background:var(--diesel)"></i>Diesel</span>
+        <span><i style="background:var(--cng)"></i>CNG</span>
+        <span><i style="background:var(--ev)"></i>Home electricity</span>
+      </div>
+      <svg class="trend-svg" data-trend viewBox="0 0 720 330" role="img" aria-label="Line chart of indexed fuel prices over 24 months: CNG rises most, home electricity rises least"></svg>
+      <p class="fineprint">Modeled trend anchored to the prototype prices on this page — direction and spread are the point, not a pump-price promise.</p>
+    </div>
+  </section>
+
+  <!-- 07 TCO -->
+  <section class="chapter reveal" id="ownership">
+    <div class="mile"><span class="mile-marker">KM 07</span><span class="mile-line"></span><span class="mile-km">THE TWIST</span></div>
+    <h2>Cheapest to run is <span class="hl">not cheapest to own.</span></h2>
+    <p class="lede">Everything so far was running cost. Now add depreciation, insurance and finance — the hatched layer — and watch the ranking reshuffle itself.</p>
+    <div class="panel">
+      <div class="rank-toggle" role="group" aria-label="Ranking basis">
+        <button data-rank="running" aria-pressed="true">Running cost only</button>
+        <button data-rank="tco" aria-pressed="false">True ownership / yr</button>
+      </div>
+      <div class="rank-list" data-rank-list></div>
+      <div class="rank-note">
+        <span><i></i>Running (fuel, toll, upkeep)</span>
+        <span><i class="fixed"></i>Depreciation + insurance + finance</span>
+      </div>
+      <div class="twist"><p data-twist>The EV wins every kilometre — then depreciation walks in and <span class="hl">CNG takes the year.</span> Toggle “True ownership” and watch diesel fall to last.</p></div>
+    </div>
+  </section>
+
+  <!-- 08 BENCHMARK -->
+  <section class="chapter reveal" id="benchmark">
+    <div class="mile"><span class="mile-marker">KM 08</span><span class="mile-line"></span><span class="mile-km">18,000-TRIP BENCHMARK</span></div>
+    <h2>18,000 trips later, <span class="hl">the pattern is blunt.</span></h2>
+    <p class="lede">Each dot is 100 modeled trips across the four states and twelve cars. Blended running cost per kilometre, all-in:</p>
+    <div class="panel">
+      <div class="dots" data-dots aria-hidden="true"></div>
+      <div class="rank-list" data-bench-list></div>
+      <p class="fineprint">Benchmark blends every state, car and road mix in the model — your own number in the odometer will sit somewhere inside this spread.</p>
+    </div>
+  </section>
+
+  <!-- 09 VERDICT -->
+  <section class="chapter reveal" id="verdict">
+    <div class="mile"><span class="mile-marker">KM 09</span><span class="mile-line"></span><span class="mile-km">YOUR VERDICT</span></div>
+    <h2>The optimizer’s <span class="hl">final board.</span></h2>
+    <p class="lede">Everything you set on the drive, totalled. Change anything above and this board rewrites itself.</p>
+    <div class="verdict">
+      <div class="v-kicker">Destination · Your setup</div>
+      <h3 data-verdict-title></h3>
+      <p class="v-sub" data-verdict-sub></p>
+    </div>
+    <div class="panel breakdown">
+      <h3 style="margin:0 0 14px;font-size:1.12rem;font-weight:900">Where each kilometre’s money goes</h3>
+      <div class="bd-bar" aria-hidden="true">
+        <div class="bd-seg fuel" data-bd="fuel"></div>
+        <div class="bd-seg toll" data-bd="toll"></div>
+        <div class="bd-seg upkeep" data-bd="upkeep"></div>
+      </div>
+      <div class="bd-legend">
+        <div class="bd-item"><div class="k"><i style="background:var(--petrol)"></i><span data-bd-fuel-label>Fuel</span></div><div class="v" data-bd-fuel-v>—</div><div class="s" data-bd-fuel-s>—</div></div>
+        <div class="bd-item"><div class="k"><i style="background:#5b6470"></i>Tolls</div><div class="v" data-bd-toll-v>—</div><div class="s" data-bd-toll-s>—</div></div>
+        <div class="bd-item"><div class="k"><i style="background:#b07d2b"></i>Upkeep</div><div class="v" data-bd-upkeep-v>—</div><div class="s">Service, tyres, consumables</div></div>
+      </div>
+      <div class="versus">
+        <div class="vs-card">
+          <div class="k">Cheapest to run · your settings</div>
+          <div class="name" data-vs-run-name>—</div>
+          <div class="fig" data-vs-run-fig>—</div>
+          <p class="why" data-vs-run-why>—</p>
+        </div>
+        <div class="vs-card">
+          <div class="k">Cheapest to own · incl. depreciation</div>
+          <div class="name" data-vs-own-name>—</div>
+          <div class="fig" data-vs-own-fig>—</div>
+          <p class="why" data-vs-own-why>—</p>
+        </div>
+      </div>
+      <div class="finale-actions">
+        <button class="btn btn-dark" data-copy>Copy my summary</button>
+        <button class="btn btn-outline" data-reset>Reset the drive</button>
+      </div>
+      <p class="fineprint" data-copy-status aria-live="polite"></p>
+    </div>
+  </section>
+
+</main>
+
+<aside class="cluster" aria-label="Live cost summary">
+  <div class="c-top"><span>Instrument cluster</span><span class="c-plate" data-c-plate><i>IND</i> KA</span></div>
+  <div class="c-num"><span class="cur">₹</span><span class="n" data-c-odo>7.49</span><span class="per">/km</span></div>
+  <div class="c-who"><span data-c-car>Maruti Swift</span> <span data-c-where>· Karnataka</span></div>
+  <div class="c-rows">
+    <div class="c-row"><span class="k">Per year</span><span class="v" data-c-annual>₹1,12,284</span></div>
+    <div class="c-row"><span class="k">Per month</span><span class="v" data-c-monthly>₹9,357</span></div>
+    <div class="c-row"><span class="k">Fuel / energy</span><span class="v" data-c-fuel>₹91,959</span></div>
+    <div class="c-row"><span class="k">Tolls</span><span class="v" data-c-toll>₹3,075</span></div>
+    <div class="c-row"><span class="k">Distance</span><span class="v" data-c-dist>15,000 km</span></div>
+  </div>
+  <nav aria-label="Chapters">
+    <a href="#state">State prices <span class="km">KM 01</span></a>
+    <a href="#car">Pick your ride <span class="km">KM 02</span></a>
+    <a href="#distance">Distance &amp; mix <span class="km">KM 03</span></a>
+    <a href="#toll">The toll trap <span class="km">KM 04</span></a>
+    <a href="#charging">Charging <span class="km">KM 05</span></a>
+    <a href="#trend">Price trend <span class="km">KM 06</span></a>
+    <a href="#ownership">The twist <span class="km">KM 07</span></a>
+    <a href="#verdict">Your verdict <span class="km">KM 09</span></a>
+  </nav>
+</aside>
+</div>
+
+<div class="wrap">
+  <footer>
+    <p><b>How to read.</b> Prices are modeled anchors for Dec 2026 (Karnataka petrol ₹111.68/L, Maharashtra ₹111.21/L, Tamil Nadu ₹107.76/L, Delhi ₹102.12/L), not live pump rates. Efficiency, upkeep and depreciation are representative figures for each model; your mileage — literally — will vary with driving style, load and traffic.</p>
+    <p>FASTag pass modeled at ₹3,075 for 200 crossings, average plaza ₹170, break-even at 19 crossings. EV tariffs: home ₹7.80/unit, DC fast ₹18.50/unit. Ownership adds straight-line depreciation over 8 years plus insurance/finance allowances.</p>
+  </footer>
+</div>
+
+<a class="mobile-bar" href="#verdict" aria-label="Jump to your verdict">
+  <span class="mb-num">₹<span data-mb-odo>7.49</span><small>/km</small></span>
+  <span class="mb-who"><span data-mb-car>Maruti Swift · KA</span><span data-mb-annual>₹1,12,284 / year · verdict ↓</span></span>
+</a>
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>

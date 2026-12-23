@@ -1,0 +1,13 @@
+vehicle_id,model_name,segment,fuel_type,city_efficiency,highway_efficiency,ex_showroom_inr,maint_cost_per_km,tank_or_battery_size
+VEH_01,Maruti Swift,Hatchback,Petrol,16.20,22.40,725000,1.15,37.0
+VEH_02,Hyundai i20,Premium Hatchback,Petrol,14.50,20.20,895000,1.32,37.0
+VEH_03,Hyundai Creta 1.4 Turbo DCT,Compact SUV,Petrol,11.80,16.40,1785000,1.68,50.0
+VEH_04,Honda City,Sedan,Petrol,14.20,18.90,1360000,1.45,40.0
+VEH_05,Maruti Baleno,Premium Hatchback,Petrol,16.80,22.90,825000,1.18,37.0
+VEH_06,Tata Nexon Diesel,Compact SUV,Diesel,17.50,23.20,1195000,1.55,44.0
+VEH_07,Mahindra XUV700 Diesel,Mid-Size SUV,Diesel,12.60,16.80,1990000,1.92,60.0
+VEH_08,Hyundai Creta Diesel,Compact SUV,Diesel,16.50,21.80,1595000,1.62,50.0
+VEH_09,Maruti WagonR CNG,Hatchback,CNG,25.50,34.00,685000,1.25,10.5
+VEH_10,Tata Punch iCNG,Micro SUV,CNG,22.00,27.50,815000,1.30,10.0
+VEH_11,Tata Nexon.ev,Compact SUV EV,EV,7.20,6.40,1499000,0.58,45.0
+VEH_12,MG ZS EV,Mid-Size SUV EV,EV,6.60,5.90,1898000,0.65,50.3
